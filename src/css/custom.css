@@ -17,3 +17,25 @@
 .hero__subtitle {
   color: #ffffff;
 }
+
+.footer,
+.footer--dark {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+html[data-theme='dark'] .navbar {
+  background-color: #1a1918;
+  color: #ffffff;
+}
+
+html[data-theme='dark'] .navbar__title,
+html[data-theme='dark'] .navbar__link,
+html[data-theme='dark'] .navbar__item a {
+  color: #ffffff;
+}
+
+html[data-theme='dark'] .navbar__link:hover,
+html[data-theme='dark'] .navbar__link--active {
+  color: #e6dfd5;
+}

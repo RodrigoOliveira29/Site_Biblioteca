@@ -5,7 +5,6 @@ import styles from './styles.module.css';
 const FeatureList = [
   {
     title: 'Catálogo e Pesquisa',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
         Consulta rápida de livros, autores e categorias com informação
@@ -15,7 +14,6 @@ const FeatureList = [
   },
   {
     title: 'Empréstimos e Prazos',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
         Controlo simples de requisições, devoluções e prazos de entrega para
@@ -25,7 +23,6 @@ const FeatureList = [
   },
   {
     title: 'Utilizadores e Favoritos',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
         Gestão de leitores e listas de favoritos para facilitar o acompanhamento
@@ -35,12 +32,9 @@ const FeatureList = [
   },
 ];
 
-function Feature({Svg, title, description}) {
+function Feature({title, description}) {
   return (
     <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
-      </div>
       <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>
         <p>{description}</p>
