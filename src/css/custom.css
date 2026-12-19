@@ -1,15 +1,15 @@
 :root {
-  --ifm-color-primary: #2e2a24;
-  --ifm-color-primary-dark: #28241f;
-  --ifm-color-primary-darker: #25211d;
-  --ifm-color-primary-darkest: #1e1b17;
-  --ifm-color-primary-light: #353029;
-  --ifm-color-primary-lighter: #39342c;
-  --ifm-color-primary-lightest: #433d34;
+  --ifm-color-primary: #5a4633;
+  --ifm-color-primary-dark: #513f2e;
+  --ifm-color-primary-darker: #4c3b2b;
+  --ifm-color-primary-darkest: #3f3124;
+  --ifm-color-primary-light: #634d38;
+  --ifm-color-primary-lighter: #68513b;
+  --ifm-color-primary-lightest: #755b42;
 }
 
 .hero--primary {
-  background-color: #2e2a24;
+  background-color: #5a4633;
   color: #ffffff;
 }
 

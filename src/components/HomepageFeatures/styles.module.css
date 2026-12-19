@@ -1,8 +1,10 @@
 .features {
   display: flex;
   align-items: center;
-  padding: 2rem 0;
+  padding: 4rem 0;
   width: 100%;
+  background-color: #22201e;
+  color: #ffffff;
 }
 
 .featureSvg {
