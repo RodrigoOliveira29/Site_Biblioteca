@@ -4,32 +4,32 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
+    title: 'Catálogo e Pesquisa',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Consulta rápida de livros, autores e categorias com informação
+        organizada e acessível num só lugar.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'Empréstimos e Prazos',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Controlo simples de requisições, devoluções e prazos de entrega para
+        manter a gestão da biblioteca em dia.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: 'Utilizadores e Favoritos',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Gestão de leitores e listas de favoritos para facilitar o acompanhamento
+        de cada utilizador do sistema.
       </>
     ),
   },
