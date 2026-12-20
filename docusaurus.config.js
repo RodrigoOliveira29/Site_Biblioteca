@@ -111,7 +111,7 @@ const config = {
             title: 'Docs',
             items: [
               {
-                label: 'Tutorial',
+                label: 'Sistema de Gestão de Biblioteca',
                 to: '/docs/intro',
               },
             ],
@@ -120,16 +120,16 @@ const config = {
             title: 'Community',
             items: [
               {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+                label: 'RodrigoOliveira29',
+                href: 'https://github.com/RodrigoOliveira29',
               },
               {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
+                label: 'BernardoGoncalves26',
+                href: 'https://github.com/BernardoGoncalves26',
               },
               {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
+                label: 'JoaoMontes79',
+                href: 'https://github.com/JoaoMontes79',
               },
             ],
           },
@@ -148,7 +148,7 @@ const config = {
           },
         ],
         copyright: `Copyright © ${new Date().getFullYear()} Biblioteca. Built with Docusaurus.`,
-      },
+},
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
