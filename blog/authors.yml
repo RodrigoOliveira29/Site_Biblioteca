@@ -1,25 +1,26 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
+bernardo:
+  name: Bernardo Gonçalves
+  title: Estudante CTeSP STI · TP3 Biblioteca
+  url: https://github.com/BernardoGoncalves26
+  image_url: https://github.com/BernardoGoncalves26.png
   page: true
   socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
+    github: BernardoGoncalves26
 
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
+rodrigo:
+  name: Rodrigo Oliveira
+  title: Estudante CTeSP STI · TP3 Biblioteca
+  url: https://github.com/RodrigoOliveira29
+  image_url: https://github.com/RodrigoOliveira29.png
+  page: true
   socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+    github: RodrigoOliveira29
+
+joao:
+  name: João Montes
+  title: Estudante CTeSP STI · TP3 Biblioteca
+  url: https://github.com/JoaoMontes79
+  image_url: https://github.com/JoaoMontes79.png
+  page: true
+  socials:
+    github: JoaoMontes79
