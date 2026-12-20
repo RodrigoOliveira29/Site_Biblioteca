@@ -1,43 +1,73 @@
-# Website
+# Site Biblioteca
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Portal de documentação e blog do projeto **Biblioteca**, desenvolvido com [Docusaurus](https://docusaurus.io/) e publicado automaticamente via **GitHub Pages**.
 
-## Installation
+Este site reúne o guia rápido de instalação, a explicação dos menus, as regras de requisição e regulamento, a arquitetura do sistema e os artigos de acompanhamento do projeto.
+
+## Ligações Principais
+
+- **Portal Online (GitHub Pages):** https://rodrigooliveira29.github.io/Site_Biblioteca/
+- **Repositório da Aplicação (`Biblioteca`):** https://github.com/RodrigoOliveira29/Biblioteca
+- **Repositório do Portal (`Site_Biblioteca`):** https://github.com/RodrigoOliveira29/Site_Biblioteca
+
+## O que encontras neste portal
+
+- **Documentação (`docs/`):**
+  - Introdução e visão geral dos módulos do sistema (`Utilizadores`, `Catálogo`, `Requisições`, `Prazos`, `Favoritos` e `Informações`).
+  - **Guia Rápido** com passos de instalação, localização do `main.py` e regulamento de requisições.
+- **Blog (`blog/`):**
+  - Artigos com o resumo das funcionalidades, catálogo, gestão de prazos e novidades do lançamento do portal.
+- **Página Inicial (`src/`):**
+  - Apresentação rápida da aplicação com acesso direto à documentação.
+
+## Estrutura do Projeto
+
+```text
+Site_Biblioteca/
+├── blog/                # Artigos e publicações do blog
+├── docs/                # Páginas de documentação em Markdown
+│   ├── guia-rapido/     # Instalação, menus e regulamento
+│   └── intro.md         # Página principal da documentação
+├── src/
+│   ├── css/custom.css   # Estilos personalizados (tema, blog, etc.)
+│   └── pages/           # Página inicial e componentes React
+├── static/img/          # Imagens e capturas de ecrã usadas no site
+├── docusaurus.config.ts # Configuração do site, navbar e footer
+└── package.json         # Dependências e scripts npm
+```
+
+## Comandos para Correr o Site e Gerir o Projeto
+
+### 1. Clonar e instalar dependências
 
 ```bash
+git clone [https://github.com/RodrigoOliveira29/Site_Biblioteca.git](https://github.com/RodrigoOliveira29/Site_Biblioteca.git)
+cd Site_Biblioteca
 npm install
 ```
 
-**Note**: feel free to use the package manager of your choice.
-
-## Local Development
+### 2. Correr localmente
 
 ```bash
-npm run start
+npm start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
+### 3. Build
 
 ```bash
 npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+### 4. Deploy no GitHub Pages
 
-## Deployment
-
-Using SSH:
+Com SSH:
 
 ```bash
 USE_SSH=true npm run deploy
 ```
 
-Not using SSH:
+Sem SSH:
 
 ```bash
-GIT_USER=<Your GitHub username> npm run deploy
+GIT_USER=RodrigoOliveira29 npm run deploy
 ```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
