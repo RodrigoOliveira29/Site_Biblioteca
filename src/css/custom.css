@@ -54,3 +54,29 @@ html[data-theme='dark'] .navbar__link--active {
   border-color: #ffffff;
   color: #22201e;
 }
+
+.blog-wrapper article + article {
+  border-top: 1px solid var(--ifm-toc-border-color);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+aside[aria-label="Blog recent posts menu"] ul li {
+  margin-bottom: 0.6rem;
+}
+
+aside[aria-label="Blog recent posts menu"] ul li a {
+  display: block;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-toc-border-color);
+  background-color: rgba(255, 255, 255, 0.02);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+aside[aria-label="Blog recent posts menu"] ul li a:hover {
+  border-color: var(--ifm-color-primary);
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: translateX(2px);
+}
