@@ -31,4 +31,4 @@ O **Sistema de Gestão de Biblioteca** é uma aplicação desenvolvida em **Pyth
 python main.py
 ```
 
-> **Próximo passo:** Consulta o **Guia Rápido** para instalação e menus ou avança para **Catálogo e Prazos**.
+> **Próximo passo:** Consulta o [**Guia Rápido**](./guia-rapido/instalacao-e-menus) para instalação e menus ou avança para [**Catálogo e Prazos**](./funcionalidades/catalogo-e-prazos).
