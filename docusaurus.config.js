@@ -12,7 +12,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'Biblioteca',
   tagline: 'Organize, pesquise e gere a sua biblioteca de forma simples',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/icone.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
