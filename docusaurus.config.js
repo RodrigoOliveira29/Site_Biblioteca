@@ -86,7 +86,8 @@ const config = {
         title: 'Biblioteca',
         logo: {
           alt: 'Logo da Biblioteca',
-          src: 'img/logo.svg',
+          src: 'img/icone.png',
+          srcDark: 'img/icone.png',
         },
         items: [
           {
